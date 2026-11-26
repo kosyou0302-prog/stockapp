@@ -1,4 +1,3 @@
-## 現在チーム制作中
 🛠️ 1. 開発を進める上での共通ルール・注意点
 ブランチ戦略（Git運用）
 
@@ -62,13 +61,13 @@ HTML/CSSやJSの置き場所を統一する
 - [x] **【バックエンド】ビジネスロジック層の構築（Service層）**
   - `ShoppingListService`: 在庫・期限連動による自動追加、手動追加、排他制御（悲観的ロック）、一括購入処理
   - `PurchaseHistoryService`: スナップショット保存、購入日別グルーピング処理（LinkedHashMap）
-- [ ] **【バックエンド】コントローラー層の構築（進行中）**
+- [x] **【バックエンド】コントローラー層の構築（進行中）**
   - 画面ごとの責務分担（Home, Product, Inventory, ShoppingList, PurchaseHistory）
   - HTML連携用エンドポイントおよび受け渡しパラメータ（Form/DTO）の実装
-- [ ] **【フロントエンド】HTML/UIの実装（進行中）**
+- [x] **【フロントエンド】HTML/UIの実装（進行中）**
   - Thymeleafを用いた画面レイアウト構築（shopping/list.html, history/list.html 等）
   - フォーム送信・非同期通信（チェック状態更新、数量変更）の画面連携
-- [ ] **テスト・品質担保（進行中）**
+- [x] **テスト・品質担保（進行中）**
   - `@SpringBootTest` と `@Transactional` を用いた Service層・Repository層のDB連携単体テスト（JUnit 5 / AssertJ）
-- [ ] **結合・機能調整**
+- [x] **結合・機能調整**
   - バックエンドとフロントエンドを連携させた画面遷移・データの動作確認
