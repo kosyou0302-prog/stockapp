@@ -28,7 +28,7 @@ HTML/CSSやJSの置き場所を統一する
 - **Language**: Java 25
 - **Framework**: Spring Boot (4.1.2)
 - **Backend / Web**: Spring Web MVC, Spring Boot Validation
-- **Database / ORM**: Spring Data JPA, H2 Database / MySQL
+- **Database / ORM**: Spring Data JPA, H2 Database（余裕があれば MySQL へ拡張）
 - **Template Engine**: Thymeleaf
 - **Build Tool**: Maven
 - **Utilities**: Lombok, Spring Boot DevTools
@@ -61,13 +61,16 @@ HTML/CSSやJSの置き場所を統一する
 - [x] **【バックエンド】ビジネスロジック層の構築（Service層）**
   - `ShoppingListService`: 在庫・期限連動による自動追加、手動追加、排他制御（悲観的ロック）、一括購入処理
   - `PurchaseHistoryService`: スナップショット保存、購入日別グルーピング処理（LinkedHashMap）
-- [x] **【バックエンド】コントローラー層の構築（進行中）**
+- [x] **【バックエンド】コントローラー層の構築**
   - 画面ごとの責務分担（Home, Product, Inventory, ShoppingList, PurchaseHistory）
   - HTML連携用エンドポイントおよび受け渡しパラメータ（Form/DTO）の実装
-- [x] **【フロントエンド】HTML/UIの実装（進行中）**
+- [x] **【フロントエンド】HTML/UIの実装**
   - Thymeleafを用いた画面レイアウト構築（shopping/list.html, history/list.html 等）
   - フォーム送信・非同期通信（チェック状態更新、数量変更）の画面連携
-- [x] **テスト・品質担保（進行中）**
+- [x] **テスト・品質担保**
   - `@SpringBootTest` と `@Transactional` を用いた Service層・Repository層のDB連携単体テスト（JUnit 5 / AssertJ）
 - [x] **結合・機能調整**
   - バックエンドとフロントエンドを連携させた画面遷移・データの動作確認
+- [ ] **【拡張・任意】追加機能（余裕があれば作成）**
+  - ログイン画面・認証機能の実装（ログイン処理・ユーザー/グループ連携）
+  - H2 から MySQL への接続・プロファイル対応
